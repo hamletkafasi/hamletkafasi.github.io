@@ -1,0 +1,6 @@
+{
+  "name": "Ruskanna - Kişisel Blog & İncelemeler",
+  "description": "Ruskanna kişisel blog platformu: Günlük yazılar, fotoğraf galerileri, detaylı kitap/film incelemeleri, YouTube entegrasyonu ve yönetim paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
